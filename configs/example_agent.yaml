@@ -1,0 +1,9 @@
+name: example_agent
+command: python example_agent.py
+model_path: /path/to/model.pt
+params:
+  - --batch-size
+  - "32"
+resources:
+  cpu: 2
+  memory: 4g
